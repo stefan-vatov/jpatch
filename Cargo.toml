@@ -1,0 +1,21 @@
+[workspace]
+members = [".", "cli"]
+resolver = "2"
+
+[package]
+name = "jpatch"
+version = "0.1.0"
+edition = "2024"
+description = "RFC 6902 JSON Patch and RFC 7396 JSON Merge Patch engine with arbitrary-precision number preservation"
+license = "MIT"
+repository = "https://github.com/stefan-vatov/jpatch"
+homepage = "https://github.com/stefan-vatov/jpatch"
+readme = "README.md"
+keywords = ["json-patch", "rfc6902", "rfc7396", "json-pointer", "cli"]
+categories = ["encoding", "parser-implementations", "command-line-utilities"]
+
+[dependencies]
+num-bigint = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["arbitrary_precision"] }
+thiserror = "2"

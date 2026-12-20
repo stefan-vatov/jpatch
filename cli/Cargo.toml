@@ -1,0 +1,18 @@
+[package]
+name = "jpatch-cli"
+version = "0.1.0"
+edition = "2024"
+description = "CLI for RFC 6902 JSON Patch and RFC 7396 JSON Merge Patch"
+license = "MIT"
+repository = "https://github.com/stefan-vatov/jpatch"
+homepage = "https://github.com/stefan-vatov/jpatch"
+
+[[bin]]
+name = "jpatch"
+path = "src/main.rs"
+
+[dependencies]
+jpatch = { path = ".." }
+clap = { version = "4", features = ["derive"] }
+serde = "1"
+serde_json = "1"
